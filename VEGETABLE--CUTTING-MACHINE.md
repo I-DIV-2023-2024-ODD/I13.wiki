@@ -2,11 +2,11 @@
 ## 1.1 Questions and answer
                      Table 1: Questions and answers
 
-|SL.No|Questions|Answer|Objective/Function/Constraint|
-|-----|---------|------|-----------------------------|
-|1.||||
-|2.||||
-|3.||||
+|SL.No|Questions|Answer|Objective|Function|Constraint|
+|-----|---------|------|---------|--------|----------|
+|1.|AUTOMATIC||||YES|
+|2.|HIGH PRODUCTIVITY||YES|||
+|3.|AVOID TIME CONSUMING||YES||
 |4.||||
 |5.||||
 |6.||||
