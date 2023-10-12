@@ -4,12 +4,12 @@
 
 |Sl.no|Functions|
 |-----|---------|
-|1.||
-|2.||
-|3.||
-|4.||
-|5.||
-|6.||
+|1.|collect the vegetables |
+|2.|stay still while cutting |
+|3.|cut properly|
+|4.|must be always clean |
+|5.|must be less time consuming|
+|6.|shall not produce more noise |
 |7.||
 |8.||
 |9.||
