@@ -9,11 +9,11 @@
 |3.|cut properly|
 |4.|must be always clean |
 |5.|must be less time consuming|
-|6.|shall not produce more noise |
-|7.||
-|8.||
-|9.||
-|10.||
+|6.|shall not produce more noise ,minimal sound is acceptable|
+|7.|machine must alert when work done|
+|8.|also give alarm when blades not fit properly|
+|9.|shall be made of non toxic substance|
+|10.|indicate internal issues such as current fluctuations also|
 
 ## 2.2 Function Tree
 
