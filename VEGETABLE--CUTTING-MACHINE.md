@@ -38,7 +38,7 @@ step1: Prepare a list of design objects
 |04|avoid time consumptions|
 |05|machine should have high productivity|
 ### Problem definition version 1.1:-
-
+college needs a  automatic vegetable and fruit cutting machine  which must have high productivity and consume less time also and must be portable also ,it shall complete its given task in 5min and must size of 2cubic meter also it shall cut the vegetables 2kkgs at a time also the budget for the machine is 7000 or extendable up to 8000 also machine must have various size in cutting of vegetables and fruits .the machine also should alert when the work is done and lastly the machine must separate the cut vegetables 
 
 ## 1.4 Identify constraints 
 step 1: Prepare a list of design constraints
@@ -46,16 +46,16 @@ step 1: Prepare a list of design constraints
 
 |SL.No|Constraints|
 |-----|-----------|
-|01||
-|02||
-|03||
-|04||
-|05||
-|06||
-|07||
-|08||
-|09||
+|01|complete task in 5min|
+|02|size must be 2cubic meter|
+|03|budget is 7000 and extendable up to 8000|
+|04|cut 2kgs of vegetables at a time |
+|05| to be made up of non toxic material|
+|06|half a kg of vegetables to be cut in 1min|
+|07|the machine must be portable also |
 ### Problem definition version 1.2:-
+the  cutting machine mainly needs to be automatic also the machine must be able to cut the vegetables and fruits in various size and shapes ,when the work is about to terminate or work is done the machine shall alert the individual present there and the machine must be hygienic and also should not produce more noise while working and minimum sound is acceptable 
+
 
 ## 1.5 Establish Functions
 Step 1:Prepare a list of design functions
@@ -63,10 +63,10 @@ Step 1:Prepare a list of design functions
 
 |SL.No|Functions|
 |-----|---------|
-|01||
-|02||
-|03||
-|04||
-|05||
+|01|machine shall be automatic|
+|02|cut vegetables and fruits in various size|
+|03|alert when the work is done |
+|04|machine must be hygienic|
+|05|must not produce more sound while cutting minimal sound is acceptable|
 
 ### Problem definition version 1.3:
