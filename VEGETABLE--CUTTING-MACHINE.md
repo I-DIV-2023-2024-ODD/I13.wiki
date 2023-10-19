@@ -7,7 +7,7 @@
 |-----|---------|------|---------|--------|----------|
 |1.|should the machine be automatic or manual?|the machine should be semi-automatic|yes|||
 |2.|machine should be fixed or portable?|machine should be portable|yes|||
-|3.|what should be the maximum weight of the machine?|||yes|
+|3.|what should be the maximum weight of the machine?|5 to 8kgs||yes|
 |4.|what should be the size of the machine?|2cubic meter|||yes|
 |5.|should be the machine user friendly|yes|yes|||
 |6.|should the machine have high productivity|yes|yes|||
