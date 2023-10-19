@@ -16,7 +16,7 @@
 |10.|indicate internal issues such as current fluctuations also|
 
 ## 2.2 Function Tree
-<img width="534" alt="fun tree" src="https://github.com/I-DIV-2023-2024-ODD/I13/assets/146080179/568910e3-4c0d-448b-abc8-abbc938693d4">
+<img width="554" alt="Capture" src="https://github.com/I-DIV-2023-2024-ODD/I13/assets/146080179/995dd4a6-b43c-40c8-9521-fc6e5eded5da">
 
 
 
@@ -35,7 +35,25 @@
 
 ## 2.3 Functional Clustering
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2.4 Sub Systems Identified
+
+
+
 
 ## 2.5 Establishing Means –Morphological Chart
 
