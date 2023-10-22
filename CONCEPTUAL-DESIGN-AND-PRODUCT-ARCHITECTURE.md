@@ -16,7 +16,7 @@
 |10.|indicate internal issues such as current fluctuations also|
 
 ## 2.2 Function Tree
-<img width="575" alt="Capture" src="https://github.com/I-DIV-2023-2024-ODD/I13/assets/146080179/ba48a4d9-be82-49d0-8593-cd52c95c34d8">
+[FUNCTION TREE.docx](https://github.com/I-DIV-2023-2024-ODD/I13/files/13062680/FUNCTION.TREE.docx)
 
 
 
