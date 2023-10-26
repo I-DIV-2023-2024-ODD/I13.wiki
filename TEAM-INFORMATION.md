@@ -1,4 +1,4 @@
-### TEAM I13# 
+### TEAM I13
 |SL.NO|NAME|DIVISION|
 |----|----|-----|
 |1|RAMKRISHNA|I|
