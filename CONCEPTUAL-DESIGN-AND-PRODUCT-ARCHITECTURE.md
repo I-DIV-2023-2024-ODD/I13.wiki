@@ -54,8 +54,8 @@
 
 
 ## 2.4 Sub Systems Identified
-|---|--------|
 |1.|Machine setting unit|
+|----|---------------|
 |2.|machine handling unit|
 |3.|indication unit|
 |4.|cutting unit|
