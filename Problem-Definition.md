@@ -69,4 +69,4 @@ Step 1:Prepare a list of design functions
 |05|must not produce more sound while cutting |
 
 ### Problem definition version 1.3:
-Design semi automatic vegetable cutting machine which must weigh around 5 to 8 kgs and occupy a space of approximately  2 cubic feet also the budget for the machine is around rs 3500 and shall be able of cutting vegetable  at rate of at least half a kg per minute ,machine must be portable and user friendly also materials used shall be hygienic and non toxic ,machine must also alert individual when the work is done and prioritizing  speed to avoid time consumtion.
+Design semi automatic vegetable cutting machine which must weigh around 5 to 8 kgs and occupy a space of approximately  2 cubic feet also the budget for the machine is around rs 3500 and shall be able of cutting vegetable  at rate of at least half a kg per minute ,machine must be portable and user friendly also materials used shall be hygienic and non toxic ,machine must also alert individual when the work is done and prioritizing  speed to avoid time consumption
