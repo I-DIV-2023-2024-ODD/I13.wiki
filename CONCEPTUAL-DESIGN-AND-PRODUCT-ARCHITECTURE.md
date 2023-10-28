@@ -6,17 +6,17 @@
 |-----|---------|
 |1.|collect the vegetables |
 |2.|stay still while cutting |
-|3.|cut properly|
+|3.| must always cut properly|
 |4.|must be always clean |
 |5.|must be less time consuming|
-|6.|shall not produce more noise ,minimal sound is acceptable|
+|6.|shall not produce more noise |
 |7.|machine must alert when work done|
-|8.|also give alarm when blades not fit properly|
+|8.|must be highly productive |
 |9.|shall be made of non toxic substance|
-|10.|indicate internal issues such as current fluctuations also|
+|10.|store the vegetables after cutting |
 
 ## 2.2 Function Tree
-<img width="552" alt="FUNTION TREE DONE" src="https://github.com/I-DIV-2023-2024-ODD/I13/assets/146080179/85c98088-2bd3-44dd-b477-9ef8dc62369f">
+
 
 
 
@@ -37,7 +37,7 @@
 
 
 ## 2.3 Functional Clustering
-![Screenshot 2023-10-26 205241](https://github.com/I-DIV-2023-2024-ODD/I13/assets/146081480/9229cf43-634c-47c7-8151-8507ffbe7b73)
+
 
 
 
@@ -57,9 +57,9 @@
 ## 2.4 Sub Systems Identified
 |1.|Machine setting unit|
 |----|---------------|
-|2.|machine handling unit|
-|3.|indication unit|
-|4.|cutting unit|
+|2.||
+|3.||
+|4.||
 
 
 
