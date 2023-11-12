@@ -7,7 +7,7 @@
 |-----|---------|------|---------|--------|----------|
 |1.|should the machine be automatic or manual?|the machine should be semi-automatic|yes|||
 |2.|machine should be fixed or portable?|machine should be portable|yes|||
-|3.|what should be the maximum weight of the machine?|5 to 8kgs||yes|
+|3.|what should be the maximum weight of the machine?|5 to 8kgs|||yes|
 |4.|what should be the size of the machine?|2cubic feet |||yes|
 |5.|should be the machine user friendly|yes|yes|||
 |6.|should the machine have high productivity|yes|yes|||
@@ -46,7 +46,7 @@ step 1: Prepare a list of design constraints
 
 |SL.No|Constraints|
 |-----|-----------|
-|01|complete task in 5min|
+|01|weight of the machine should be 5to 8kg's|
 |02|size must be 2cubic feet|
 |03|budget for machine is 3500|
 |04| to be made up of non toxic material|
