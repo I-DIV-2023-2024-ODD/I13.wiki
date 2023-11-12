@@ -57,11 +57,11 @@
 
 
 ## 2.4 Sub Systems Identified
-|1.|Machine setting unit|
+|1.|vegetable cutting unit|
 |----|---------------|
-|2.||
-|3.||
-|4.||
+|2.|vegetable handling unit|
+|3.|indication unit|
+
 
 
 
