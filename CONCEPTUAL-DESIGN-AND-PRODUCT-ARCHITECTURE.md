@@ -38,6 +38,7 @@
 
 
 ## 2.3 Functional Clustering
+![CLUSTERING](https://github.com/I-DIV-2023-2024-ODD/I13/assets/146081480/682af3ce-fa88-4384-96c1-227be0ce7593)
 
 
 
