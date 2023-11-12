@@ -16,6 +16,7 @@
 |10.|store the vegetables after cutting |
 
 ## 2.2 Function Tree
+![FUNCTION TREE 2](https://github.com/I-DIV-2023-2024-ODD/I13/assets/146081480/a0881ecc-ff2a-4000-bcf2-cfa5fa719b20)
 
 
 
