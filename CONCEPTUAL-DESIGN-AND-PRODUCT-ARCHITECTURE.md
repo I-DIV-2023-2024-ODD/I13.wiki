@@ -69,6 +69,7 @@
 
 ## 2.6 Concept Generation
 ### 2.6.1 Concept 1
+![concept](https://github.com/I-DIV-2023-2024-ODD/I13/assets/146081480/931b85a0-eaaf-4f35-890e-629c8af1469d)
 
 
 
