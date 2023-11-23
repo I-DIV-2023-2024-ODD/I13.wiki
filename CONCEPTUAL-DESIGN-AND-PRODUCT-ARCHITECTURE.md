@@ -74,6 +74,7 @@
 
 
 ### 2.6.2 Concept 2
+![concept](https://github.com/I-DIV-2023-2024-ODD/I13/assets/146081480/6aa66c17-d15c-4f70-a3f6-f1a950980a6c)
 
 
 
