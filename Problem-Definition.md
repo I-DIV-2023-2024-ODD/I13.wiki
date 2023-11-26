@@ -38,7 +38,7 @@ step1: Prepare a list of design objects
 |04|avoid time consumptions|
 |05|machine should have high productivity|
 ### Problem definition version 1.1:-
-college needs a semi  automatic vegetable and fruit cutting machine  which must have high productivity and consume less time also and must be portable also ,it shall complete its given task in 5 min and must size of 2cubic  feet also it shall cut the vegetables half a kg  of vegetables in a minute  .  the budget for the machine is 3500 , also machine must have various size in cutting of vegetables and fruits .the machine also should alert when the work is done and lastly the machine must separate the cut vegetables 
+college needs a semi  automatic vegetable and fruit cutting machine  which must have high productivity and consume less time also and must be portable also ,it shall complete its given task in 5 min and must be  size of 2cubic  feet also it shall cut  half a kg  of vegetables in a minute  .  the budget for the machine is rupees 3500 , also machine must have various size in cutting of vegetables and fruits .The machine also should alert when the work is done .
 
 ## 1.4 Identify constraints 
 step 1: Prepare a list of design constraints
@@ -48,12 +48,12 @@ step 1: Prepare a list of design constraints
 |-----|-----------|
 |01|weight of the machine should be 5to 8kg's|
 |02|size must be 2cubic feet|
-|03|budget for machine is 3500|
+|03|budget for machine is rupees 3500|
 |04| to be made up of non toxic material|
-|05|half a kg of vegetables to be cut in 1min|
+|05|half a kg of vegetables to be cut in 1 min|
 |06|the machine must be portable also |
 ### Problem definition version 1.2:-
-the  cutting machine mainly needs to be automatic also the machine must be able to cut the vegetables and fruits in various size and shapes ,when the work is about to terminate or work is done the machine shall alert the individual present there and the machine must be hygienic and also should not produce more noise while working 
+The  cutting machine mainly needs to be semi automatic also the machine must be able to cut the vegetables and fruits in various size and shapes ,when the work is about to terminate or work is done the machine shall alert the individual present there and the machine must be hygienic and also should not produce more noise while working .
 
 
 ## 1.5 Establish Functions
@@ -69,4 +69,4 @@ Step 1:Prepare a list of design functions
 |05|must not produce more sound while cutting |
 
 ### Problem definition version 1.3:
-Design semi automatic vegetable cutting machine which must weigh around 5 to 8 kgs and occupy a space of approximately  2 cubic feet also the budget for the machine is around rs 3500 and shall be able of cutting vegetable  at rate of at least half a kg per minute ,machine must be portable and user friendly also materials used shall be hygienic and non toxic ,machine must also alert individual when the work is done and prioritizing  speed to avoid time consumption
+Design semi automatic vegetable cutting machine which must weigh around 5 to 8 kgs and occupy a space of approximately  2 cubic feet also the budget for the machine is around rs 3500 and shall be able of cutting vegetable  at rate of at least half a kg per minute ,machine must be portable and user friendly also materials used shall be hygienic and non toxic ,machine must also alert individual when the work is done and prioritizing  speed to avoid time consumption.
