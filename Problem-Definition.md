@@ -38,7 +38,7 @@ step1: Prepare a list of design objects
 |04|avoid time consumptions|
 |05|machine should have high productivity|
 ### Problem definition version 1.1:-
-college needs a semi  automatic vegetable and fruit cutting machine  which must have high productivity and consume less time also and must be portable also ,it shall complete its given task in 5 min and must be  size of 2cubic  feet also it shall cut  half a kg  of vegetables in a minute  .  the budget for the machine is rupees 3500 , also machine must have various size in cutting of vegetables and fruits .The machine also should alert when the work is done .
+College needs a semi  automatic vegetable and fruit cutting machine  which must have high productivity and consume less time also and must be portable also ,it shall complete its given task in 5 min and must be  size of 2cubic  feet also it shall cut  half a kg  of vegetables in a minute  .  the budget for the machine is rupees 3500 , also machine must have various size in cutting of vegetables and fruits .The machine also should alert when the work is done .
 
 ## 1.4 Identify constraints 
 step 1: Prepare a list of design constraints
