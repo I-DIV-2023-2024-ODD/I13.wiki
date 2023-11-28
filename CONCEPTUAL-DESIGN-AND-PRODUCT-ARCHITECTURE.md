@@ -66,6 +66,7 @@
 
 
 ## 2.5 Establishing Means –Morphological Chart
+![morphological chart](https://github.com/I-DIV-2023-2024-ODD/I13/assets/146081480/c84999b9-f5f9-453d-ab09-59793e28f691)
 
 ## 2.6 Concept Generation
 ### 2.6.1 Concept 1
