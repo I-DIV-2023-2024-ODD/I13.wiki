@@ -84,4 +84,3 @@
 
 
 ### 2.6.4 Concept 4
-![design 4](https://github.com/I-DIV-2023-2024-ODD/I13/assets/146080179/cc6e11c4-476c-417e-a081-bd93db1b5c7e)
