@@ -69,7 +69,7 @@ the adapter  which we select  should be more than above calculated value
 
 
      
-## CARBON FOOT PRLNT
+## CARBON FOOT PRINT
 Assuming that machine works for 5 hours a day
 
 carbon footprint is amount of carbon-di-oxide released into atmosphere as a result of activity
