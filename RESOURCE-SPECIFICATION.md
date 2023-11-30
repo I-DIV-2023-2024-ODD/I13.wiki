@@ -1,4 +1,4 @@
-TORQUE CALCULATION 
+## TORQUE CALCULATION 
 
 to find T = F*r 
 to find F
@@ -53,7 +53,7 @@ T = 1.93 * 1.5
 
 
 
-POWER ADAPTER CALCULATION 
+## POWER ADAPTER CALCULATION 
 
 DC geared motor current = 500mA 
 we require  1 DC motor 
@@ -69,13 +69,24 @@ the adapter  which we select  should be more than above calculated value
 
 
      
+## CARBON FOOT PRLNT
+Assuming that machine works for 5 hours a day
 
+carbon footprint is amount of carbon-di-oxide released into atmosphere as a result of activity
 
+1.Total usage in a day = 12w*5h =60wh=0.06 kwh
 
+2. yearly usage =0.06*300 days=18kwh
 
+3.assuming cost of energy is Rs8/kwh
 
+yearly money spent = 18kwh*Rs8 =Rs144
 
+4.Assuming carbon emission factor is 0.85kg of co2/year
 
+  = 18 kwh*0.85 kg of co2/ year =15.3 kg of co2
+
+therefore carbon emission by vegetable cutting machine is 15.3 kg of co2 per year 
 
 
 
